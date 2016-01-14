@@ -6,7 +6,7 @@ openssl req -x509 -sha256 -newkey rsa:2048 -keyout server.pem -out server.pem -d
 #2. start python https server with SSLServer.py
 
 #3. get SSL cert info with get_cert.sh
-openssl s_client -showcerts -connect 10.140.44.106 < /dev/null
+openssl s_client -showcerts -connect 10.140.44.106:443 < /dev/null
 
 #4. view download SSL cert info with view_openssl.sh
 
